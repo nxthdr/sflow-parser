@@ -1,8 +1,9 @@
-name: CI
+name: CICD
 
 on:
   push:
     branches: [ main, "renovate/**" ]
+    tags: [ "v*" ]
   pull_request:
     branches: [ main ]
 
@@ -46,3 +47,12 @@ jobs:
 
     - name: Run specs validation
       run: cargo test --test specs_test -- --nocapture --ignored
+
+  # crates.io release and GitHub Release on version tags (vX.Y.Z)
+  crate:
+    needs: rust
+    if: startsWith(github.ref, 'refs/tags/v')
+    permissions:
+      contents: write   # GitHub Release
+      id-token: write   # crates.io Trusted Publishing
+    uses: nxthdr/.github/.github/workflows/crate.yml@main
