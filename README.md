@@ -1,6 +1,6 @@
 # InMon sFlow v5 Parser
 
-[![CI Status](https://img.shields.io/github/actions/workflow/status/nxthdr/sflow-parser/ci.yml?logo=github&label=build)](https://github.com/nxthdr/sflow-parser/actions/workflows/ci.yml)
+[![CI Status](https://img.shields.io/github/actions/workflow/status/nxthdr/sflow-parser/cicd.yml?logo=github&label=build)](https://github.com/nxthdr/sflow-parser/actions/workflows/cicd.yml)
 [![Crates.io](https://img.shields.io/crates/v/sflow-parser?color=blue&logo=rust)](https://crates.io/crates/sflow-parser)
 [![Docs](https://img.shields.io/docsrs/sflow-parser?logo=rust)](https://docs.rs/sflow-parser)
 [![Codecov](https://img.shields.io/codecov/c/github/nxthdr/sflow-parser?logo=codecov)](https://codecov.io/gh/nxthdr/sflow-parser)
